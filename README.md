@@ -1,4 +1,10 @@
+[![Fjell Lib · Python. Operations for your data model.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/python-lib.jpg)](https://getfjell.com/lib.html?language=python)
+
+[Field guide](https://getfjell.com/lib.html?language=python) · [Diagram](https://getfjell.com/diagrams.html?language=python#flow-lib) · [Connections](https://getfjell.com/architecture.html?language=python#part-lib) · [Playbook](https://github.com/fjellgrunn/python-lib/blob/de490f7139c5bb06c2ad94a1c955e20b31ee093d/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell lib for Python
+
+> Define the operations an application actually needs. Treat a duplicate create, a missing update and a retry as separate cases.
 
 **Source preview · Python 3.11+ · Apache-2.0**
 
